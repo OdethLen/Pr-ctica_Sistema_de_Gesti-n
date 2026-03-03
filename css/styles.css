@@ -1,0 +1,198 @@
+/* ===== Fuentes mágicas naturales ===== */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500&display=swap');
+
+/* ===== Fondo naturaleza ===== */
+.nature-body {
+    background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6') no-repeat center center/cover;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+}
+
+/* Capa oscura elegante */
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 35, 10, 0.65);
+    backdrop-filter: blur(4px);
+    z-index: 0;
+}
+
+/* ===== Navbar mágica ===== */
+.navbar {
+    background: rgba(20, 60, 20, 0.7) !important;
+    backdrop-filter: blur(10px);
+    z-index: 2;
+}
+
+.navbar-brand {
+    font-family: 'Cinzel', serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #e8f5e9 !important;
+}
+
+/* ===== Card estilo vidrio ===== */
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(18px);
+    border-radius: 20px;
+    border: 1px solid rgba(200, 255, 200, 0.2);
+    box-shadow: 0 20px 45px rgba(0, 50, 0, 0.4);
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+
+/* Título elegante */
+h4 {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 1.5px;
+    color: #c8facc;
+    text-shadow: 0 0 12px rgba(144, 238, 144, 0.6);
+}
+
+/* ===== TABLA VERDE MÁGICA ===== */
+
+.table {
+    background: rgba(20, 70, 20, 0.55) !important;
+    color: #e8f5e9 !important;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* Encabezado */
+.table thead {
+    background: linear-gradient(90deg, #1b5e20, #2e7d32) !important;
+    color: #ffffff !important;
+}
+
+.table thead th {
+    border-bottom: 1px solid rgba(200, 255, 200, 0.3) !important;
+}
+
+/* Filas */
+.table tbody tr {
+    background-color: rgba(30, 90, 30, 0.45) !important;
+    transition: 0.3s ease;
+}
+
+/* Hover elegante */
+.table-hover tbody tr:hover {
+    background-color: rgba(144, 238, 144, 0.25) !important;
+    transform: scale(1.01);
+}
+
+/* Bordes */
+.table td,
+.table th {
+    border-color: rgba(200, 255, 200, 0.15) !important;
+}
+/* ===== Badges personalizados ===== */
+.badge.bg-success {
+    background: linear-gradient(45deg, #2e7d32, #66bb6a) !important;
+}
+
+.badge.bg-danger {
+    background: linear-gradient(45deg, #b71c1c, #ef5350) !important;
+}
+
+/* ===== Botones suaves ===== */
+.btn-light {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.btn-light:hover {
+    background: rgba(255, 255, 255, 0.35);
+}
+
+/* ===== Fondo exclusivo Dashboard - Helechos mágicos ===== */
+.dashboard-body {
+    background: url('https://images.unsplash.com/photo-1497250681960-ef046c08a56e') no-repeat center center/cover;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+}
+
+
+/* ===== LOGIN ===== */
+
+.login-body {
+    background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6') no-repeat center center/cover;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+}
+
+/* Overlay oscuro */
+.login-body .overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 50, 20, 0.65);
+    backdrop-filter: blur(4px);
+    z-index: 0;
+}
+
+/* Centrado correcto */
+.login-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Card */
+.login-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(18px);
+    border-radius: 20px;
+    border: 1px solid rgba(200, 255, 200, 0.2);
+    box-shadow: 0 20px 45px rgba(0, 50, 0, 0.4);
+    color: white;
+    width: 400px;
+    position: relative;
+    z-index: 2;
+}
+
+
+/* ===== REGISTRO - TEXTO VISIBLE ===== */
+
+.container .card {
+    color: #0a240c; /* Verde oscuro elegante */
+}
+
+.container .card label {
+    color: #0a240c;
+    font-weight: 500;
+}
+
+.container .card h4 {
+    color: #0a240c;
+}
+
+.container .card .form-control,
+.container .card .form-select {
+    color: #0a240c;
+}
+
+/* ===== BOTONES VERDES PERSONALIZADOS ===== */
+
+.btn-primary {
+    background-color: #305f34 !important;
+    border-color: #305f34 !important;
+}
+
+.btn-primary:hover {
+    background-color: #254a28 !important;
+    border-color: #254a28 !important;
+}
+
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: #1e3d21 !important;
+    border-color: #1e3d21 !important;
+    box-shadow: 0 0 0 0.25rem rgba(48, 95, 52, 0.4) !important;
+}
